@@ -1,0 +1,5 @@
+numpy>=1.24
+Pillow>=9.1
+matplotlib>=3.6
+imageio-ffmpeg>=0.6
+viser==1.1.1
