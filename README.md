@@ -10,6 +10,14 @@
 
 </div>
 
+<p align="center">
+  <a href="https://zhengxunzhi.github.io/sift4d/#explore">
+    <img src="docs/demo.gif" width="560" alt="A toy train in motion, shown with 3D tracks and depth from rotating viewpoints.">
+  </a>
+  <br>
+  <a href="https://zhengxunzhi.github.io/sift4d/#explore"><strong>Open the interactive 3D demo ↗</strong></a>
+</p>
+
 ![SIFT-4D training pipeline showing motion-aware filtering, selective transfer and 4D predictions](docs/pipeline.webp)
 
 ## TODO
