@@ -1,22 +1,19 @@
 <div align="center">
 <h1>SIFT-4D: Learning Selective Transfer for Feed-forward 4D Reconstruction and Tracking in Real-world Videos</h1>
 
-<a href="https://zhengxunzhi.github.io/sift4d/"><img src="docs/project.svg" alt="Project Page"></a>
-<a href="https://zhengxunzhi.github.io/sift4d/SIFT-4D.pdf"><img src="docs/paper.svg" alt="Paper"></a>
+[Xunzhi Zheng](mailto:xzhengba@connect.ust.hk), [Dan Xu](https://www.danxurgb.net/)
 
 **The Hong Kong University of Science and Technology**
 
-[Xunzhi Zheng](mailto:xzhengba@connect.ust.hk), [Dan Xu](https://www.danxurgb.net/)
+<p align="center">
+  <a href="https://zhengxunzhi.github.io/sift4d/"><img src="docs/project.svg" alt="Project Page"></a>
+  <a href="https://arxiv.org/abs/2612.40950"><img src="docs/paper.svg" alt="arXiv 2612.40950"></a>
+  <a href="https://zhengxunzhi.github.io/sift4d/#explore"><img src="docs/viewer.svg" alt="Interactive Viewer"></a>
+</p>
+
+<a href="https://zhengxunzhi.github.io/sift4d/#explore"><img src="docs/demo.gif" width="560" alt="Rotate the 3D reconstruction in the interactive viewer. Preview of a toy train with motion tracks and depth."></a>
 
 </div>
-
-<p align="center">
-  <a href="https://zhengxunzhi.github.io/sift4d/#explore">
-    <img src="docs/demo.gif" width="560" alt="A toy train in motion, shown with 3D tracks and depth from rotating viewpoints.">
-  </a>
-  <br>
-  <a href="https://zhengxunzhi.github.io/sift4d/#explore"><strong>Open the interactive 3D demo ↗</strong></a>
-</p>
 
 ![SIFT-4D training pipeline showing motion-aware filtering, selective transfer and 4D predictions](docs/pipeline.webp)
 
